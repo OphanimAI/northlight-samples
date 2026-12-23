@@ -4,68 +4,107 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Northlight Media — SMS/MMS Sample Photo Opt-In</title>
+<meta name="description" content="Opt in to receive Northlight Media sample photos by SMS/MMS. Enter your mobile number and confirm your consent.">
 <style>
-  :root { --ink:#14181f; --muted:#5b6673; --line:#dfe5ec; --accent:#0b63c5; --bg:#f4f7fb; }
+  :root { --navy:#0b1f33; --ink:#101a26; --muted:#5a6777; --line:#e1e7ef; --accent:#1668e3; --accent-dark:#0f4fb4; --bg:#f5f8fc; }
   * { box-sizing: border-box; }
-  body { margin:0; font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
-  header { background:#0f1b2d; color:#fff; padding:22px 20px; }
-  header .wrap, main, footer .wrap { max-width:720px; margin:0 auto; }
-  header h1 { margin:0; font-size:1.35rem; letter-spacing:.02em; }
-  header p { margin:4px 0 0; color:#b9c7da; font-size:.9rem; }
-  main { background:#fff; padding:28px 24px; margin:24px auto; border:1px solid var(--line); border-radius:12px; }
-  h2 { font-size:1.4rem; margin:0 0 6px; }
-  .lede { color:var(--muted); margin:0 0 22px; }
-  label.field { display:block; font-weight:600; margin:0 0 6px; }
-  input[type="tel"] { width:100%; padding:13px 14px; font-size:1rem; border:1px solid #b9c4d2; border-radius:9px; }
-  input[type="tel"]:focus { outline:2px solid var(--accent); border-color:var(--accent); }
-  .consent { display:flex; gap:10px; align-items:flex-start; margin:18px 0 8px; }
-  .consent input { margin-top:4px; width:18px; height:18px; flex:none; }
-  .consent span { font-size:.95rem; }
-  button { display:inline-block; margin-top:14px; width:100%; padding:14px; font-size:1.05rem; font-weight:700; color:#fff; background:var(--accent); border:0; border-radius:9px; cursor:pointer; }
-  button:hover { background:#094fa0; }
-  .alt { margin:20px 0 0; padding-top:16px; border-top:1px solid var(--line); font-size:.95rem; }
-  ul.disclosures { margin:16px 0 0; padding-left:20px; color:var(--muted); font-size:.92rem; }
+  body { margin:0; font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); -webkit-font-smoothing:antialiased; }
   a { color:var(--accent); }
-  footer { color:var(--muted); font-size:.85rem; padding:0 20px 36px; text-align:center; }
+  a:focus-visible, button:focus-visible, input:focus-visible { outline:3px solid #7fb0f5; outline-offset:2px; }
+  .wrap { max-width:720px; margin:0 auto; padding:0 22px; }
+  header.site { background:var(--navy); color:#fff; }
+  .nav { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 0; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:11px; text-decoration:none; color:#fff; font-weight:700; font-size:1.08rem; }
+  nav.links { display:flex; gap:18px; flex-wrap:wrap; }
+  nav.links a { color:#c6d4e6; text-decoration:none; font-size:.93rem; font-weight:600; }
+  nav.links a:hover, nav.links a[aria-current="page"] { color:#fff; }
+  .page-head { background:linear-gradient(160deg, #0b1f33 0%, #123a63 65%, #14508a 100%); color:#fff; padding:36px 0 34px; }
+  .page-head h1 { margin:0 0 6px; font-size:clamp(1.5rem, 4vw, 1.9rem); }
+  .page-head p { margin:0; color:#c9d8ea; max-width:560px; }
+  main { padding:28px 0 8px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:26px 24px; box-shadow:0 6px 18px rgba(16,26,38,.05); }
+  h2 { font-size:1.15rem; margin:0 0 4px; }
+  .lede { color:var(--muted); margin:0 0 20px; font-size:.96rem; }
+  label.field { display:block; font-weight:700; margin:0 0 7px; font-size:.95rem; }
+  input[type="tel"] { width:100%; padding:14px 15px; font-size:1.02rem; border:1px solid #b7c3d2; border-radius:10px; background:#fff; }
+  input[type="tel"]:focus { outline:3px solid #9ec2f7; border-color:var(--accent); }
+  .consent { display:flex; gap:11px; align-items:flex-start; margin:18px 0 4px; padding:14px 15px; background:#f7faff; border:1px solid #dbe7f8; border-radius:10px; }
+  .consent input { margin-top:3px; width:19px; height:19px; flex:none; accent-color:var(--accent); }
+  .consent span { font-size:.93rem; color:#2c3a4a; }
+  button.btn { display:block; width:100%; margin-top:16px; padding:15px; font-size:1.05rem; font-weight:800; color:#fff; background:var(--accent); border:0; border-radius:10px; cursor:pointer; }
+  button.btn:hover { background:var(--accent-dark); }
+  .alt { margin:22px 0 0; padding-top:18px; border-top:1px solid var(--line); font-size:.95rem; }
+  .disclosures { margin:14px 0 0; padding-left:20px; color:var(--muted); font-size:.9rem; }
+  .note { margin-top:18px; background:#fff8ec; border:1px solid #f0dcb4; border-radius:12px; padding:14px 16px; color:#5a4720; font-size:.9rem; }
+  footer.site { margin-top:34px; border-top:1px solid var(--line); background:#fff; color:var(--muted); font-size:.88rem; }
+  footer.site .wrap { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; padding:20px 22px 26px; }
+  footer.site a { color:var(--muted); text-decoration:none; }
+  footer.site a:hover { color:var(--accent); }
+  .foot-links { display:flex; gap:16px; flex-wrap:wrap; }
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <h1>Northlight Media</h1>
-    <p>SMS/MMS Sample Photo Program</p>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Northlight Media home">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#1668e3"/><path d="M9 22V10l14 12V10" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Northlight Media
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="index.html">Overview</a>
+      <a href="optin.html" aria-current="page">Opt-In</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
   </div>
 </header>
 
-<main>
-  <h2>Subscribe to sample photo messages</h2>
-  <p class="lede">Enter your mobile number and confirm your consent to receive sample photo messages by MMS from Northlight Media.</p>
+<section class="page-head">
+  <div class="wrap">
+    <h1>Opt in to sample photo messages</h1>
+    <p>Enter your mobile number and confirm your consent to receive SMS/MMS messages from Northlight Media.</p>
+  </div>
+</section>
 
-  <form action="https://formsubmit.co/support@ophanim.ai" method="POST">
-    <input type="hidden" name="_subject" value="Northlight Media SMS/MMS Opt-In">
-    <label class="field" for="phone">Mobile phone number</label>
-    <input id="phone" type="tel" name="phone" autocomplete="tel" required placeholder="+1 253 555 0123">
+<main class="wrap">
+  <div class="card">
+    <h2>Mobile phone opt-in</h2>
+    <p class="lede">We will only use your mobile number to send the sample photos you request and to respond to STOP and HELP requests.</p>
 
-    <label class="consent">
-      <input type="checkbox" name="consent" value="yes" required>
-      <span>By checking this box, I agree to receive SMS/MMS messages from <strong>Northlight Media</strong> at the number above, including sample photos. Message frequency varies (about 1 message per request). Message and data rates may apply. Reply <strong>STOP</strong> to cancel, <strong>HELP</strong> for help. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</span>
-    </label>
+    <form action="https://formsubmit.co/support@ophanim.ai" method="POST">
+      <input type="hidden" name="_subject" value="Northlight Media SMS/MMS Opt-In">
+      <label class="field" for="phone">Mobile phone number</label>
+      <input id="phone" type="tel" name="phone" autocomplete="tel" required placeholder="+1 253 555 0123">
 
-    <button type="submit">Subscribe</button>
-  </form>
+      <label class="consent">
+        <input type="checkbox" name="consent" value="yes" required>
+        <span>I agree to receive SMS/MMS messages from <strong>Northlight Media</strong> at the mobile number above, including sample photos. Message frequency varies (about 1 message per request). Message and data rates may apply. Reply <strong>STOP</strong> to cancel, <strong>HELP</strong> for help. Consent is not a condition of purchase. See our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</span>
+      </label>
 
-  <p class="alt"><strong>Or text START</strong> to <strong>+1 253 294 7699</strong> to opt in. Reply STOP to cancel, HELP for help.</p>
+      <button class="btn" type="submit">Subscribe</button>
+    </form>
 
-  <ul class="disclosures">
-    <li>Messages are sent from +1 253 294 7699.</li>
-    <li>Consent is not a condition of purchase.</li>
-    <li>We do not sell or share your mobile information with third parties or affiliates for marketing purposes.</li>
-    <li>Contact: <a href="mailto:support@ophanim.ai">support@ophanim.ai</a></li>
-  </ul>
+    <p class="alt"><strong>Or text START to +1 253 294 7699.</strong> Reply STOP to cancel, HELP for help. Messages are sent from +1 253 294 7699.</p>
+
+    <ul class="disclosures">
+      <li>Message frequency varies (about 1 message per request); message and data rates may apply.</li>
+      <li>Reply STOP to cancel and receive no further messages, or HELP for help.</li>
+      <li>We do not sell or share your mobile information with third parties or affiliates for marketing purposes.</li>
+      <li>Questions? Email <a href="mailto:support@ophanim.ai">support@ophanim.ai</a>.</li>
+    </ul>
+  </div>
 </main>
 
-<footer>
-  <div class="wrap">Northlight Media &middot; Sample photo delivery by MMS</div>
+<footer class="site">
+  <div class="wrap">
+    <span>&copy; 2026 Northlight Media</span>
+    <span class="foot-links">
+      <a href="index.html">Overview</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="mailto:support@ophanim.ai">support@ophanim.ai</a>
+    </span>
+  </div>
 </footer>
 </body>
 </html>

@@ -4,60 +4,113 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Northlight Media — Privacy Policy</title>
+<meta name="description" content="Northlight Media Privacy Policy for the SMS/MMS Sample Photo Program.">
 <style>
-  :root { --ink:#14181f; --muted:#5b6673; --line:#dfe5ec; --accent:#0b63c5; --bg:#f4f7fb; }
+  :root { --navy:#0b1f33; --ink:#101a26; --muted:#5a6777; --line:#e1e7ef; --accent:#1668e3; --bg:#f5f8fc; }
   * { box-sizing: border-box; }
-  body { margin:0; font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
-  header { background:#0f1b2d; color:#fff; padding:22px 20px; }
-  header .wrap, main, footer .wrap { max-width:760px; margin:0 auto; }
-  header h1 { margin:0; font-size:1.35rem; letter-spacing:.02em; }
-  header p { margin:4px 0 0; color:#b9c7da; font-size:.9rem; }
-  main { background:#fff; padding:28px 24px; margin:24px auto; border:1px solid var(--line); border-radius:12px; }
-  h2 { font-size:1.35rem; margin:26px 0 8px; }
-  h2:first-of-type { margin-top:0; }
-  p, li { color:#2b3440; }
-  .updated { color:var(--muted); font-size:.9rem; margin:0 0 20px; }
+  body { margin:0; font:16px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); -webkit-font-smoothing:antialiased; }
   a { color:var(--accent); }
-  footer { color:var(--muted); font-size:.85rem; padding:0 20px 36px; text-align:center; }
+  a:focus-visible { outline:3px solid #7fb0f5; outline-offset:2px; }
+  .wrap { max-width:780px; margin:0 auto; padding:0 22px; }
+  header.site { background:var(--navy); color:#fff; }
+  .nav { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:16px 0; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:11px; text-decoration:none; color:#fff; font-weight:700; font-size:1.08rem; }
+  nav.links { display:flex; gap:18px; flex-wrap:wrap; }
+  nav.links a { color:#c6d4e6; text-decoration:none; font-size:.93rem; font-weight:600; }
+  nav.links a:hover, nav.links a[aria-current="page"] { color:#fff; }
+  .page-head { background:linear-gradient(160deg, #0b1f33 0%, #123a63 65%, #14508a 100%); color:#fff; padding:36px 0 34px; }
+  .page-head h1 { margin:0 0 6px; font-size:clamp(1.5rem, 4vw, 1.9rem); }
+  .page-head p { margin:0; color:#c9d8ea; }
+  main { padding:28px 0 8px; }
+  article.card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:30px 28px; box-shadow:0 6px 18px rgba(16,26,38,.05); }
+  .updated { color:var(--muted); font-size:.9rem; margin:0 0 22px; }
+  h2 { font-size:1.14rem; margin:28px 0 8px; letter-spacing:-.005em; }
+  h2:first-of-type { margin-top:0; }
+  p, li { color:#2d3b4b; }
+  p { margin:0 0 12px; }
+  .highlight { background:#f2f8ff; border-left:4px solid var(--accent); padding:14px 16px; border-radius:0 10px 10px 0; margin:12px 0 16px; }
+  footer.site { margin-top:34px; border-top:1px solid var(--line); background:#fff; color:var(--muted); font-size:.88rem; }
+  footer.site .wrap { display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; padding:20px 22px 26px; }
+  footer.site a { color:var(--muted); text-decoration:none; }
+  footer.site a:hover { color:var(--accent); }
+  .foot-links { display:flex; gap:16px; flex-wrap:wrap; }
 </style>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <h1>Northlight Media</h1>
-    <p>Privacy Policy</p>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Northlight Media home">
+      <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#1668e3"/><path d="M9 22V10l14 12V10" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Northlight Media
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="index.html">Overview</a>
+      <a href="optin.html">Opt-In</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
   </div>
 </header>
 
-<main>
-  <p class="updated">Effective date: December 23, 2026</p>
+<section class="page-head">
+  <div class="wrap">
+    <h1>Privacy Policy</h1>
+    <p>How Northlight Media handles your mobile number and SMS/MMS consent information.</p>
+  </div>
+</section>
 
-  <h2>Overview</h2>
-  <p>Northlight Media ("we", "us") operates an SMS/MMS sample photo program. This Privacy Policy explains what information we collect when you opt in to the program, how we use it, and how you can stop receiving messages.</p>
+<main class="wrap">
+  <article class="card">
+    <p class="updated">Effective date: December 23, 2026</p>
 
-  <h2>Information we collect</h2>
-  <p>When you opt in by submitting the <a href="optin.html">opt-in form</a> or by texting START, we collect the mobile phone number you provide and your consent record (date/time of opt-in). We do not collect names, mailing addresses, or payment information through the SMS/MMS program.</p>
+    <h2>Overview</h2>
+    <p>Northlight Media ("we", "us", "our") operates the Northlight Media SMS/MMS Sample Photo Program. This Privacy Policy describes the information we collect when you opt in to the program, how we use it, and the choices you have.</p>
 
-  <h2>How we use your mobile number</h2>
-  <p>We use your mobile number only to send the sample photo messages you requested and to respond to HELP or STOP requests. Message frequency varies (about one message per request). Message and data rates may apply.</p>
+    <h2>Information we collect</h2>
+    <p>When you opt in by submitting our <a href="optin.html">opt-in form</a> or by texting START to +1 253 294 7699, we collect the mobile phone number you provide and a record of your consent (including the date and time of opt-in). We do not collect your name, mailing address, or payment information through the SMS/MMS program.</p>
 
-  <h2>SMS/mobile opt-in data</h2>
-  <p><strong>No mobile information will be shared with third parties or affiliates for marketing or promotional purposes.</strong> Text messaging originator opt-in data and consent are not shared with any third parties. We do not sell your mobile number or SMS consent information.</p>
+    <h2>How we use your mobile number</h2>
+    <p>We use your mobile number to send the sample photo messages you requested and to respond to HELP and STOP requests. Message frequency varies (about 1 message per request). Message and data rates may apply.</p>
 
-  <h2>How to opt out</h2>
-  <p>Reply <strong>STOP</strong> to any message from us to cancel. Reply <strong>HELP</strong> for help, or contact us at <a href="mailto:support@ophanim.ai">support@ophanim.ai</a>.</p>
+    <h2>SMS/mobile opt-in data</h2>
+    <div class="highlight">
+      <p><strong>No mobile information will be shared with third parties or affiliates for marketing or promotional purposes.</strong> Text messaging originator opt-in data and consent will not be shared with any third parties. All other categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties. We do not sell your mobile number or SMS consent information.</p>
+    </div>
 
-  <h2>Data retention</h2>
-  <p>We keep your mobile number and consent record for as long as you remain subscribed and for a reasonable period afterward to honor opt-out requests, then delete it.</p>
+    <h2>Opting out and help</h2>
+    <p>Reply <strong>STOP</strong> to any message from us to cancel. Reply <strong>HELP</strong> for help, or email <a href="mailto:support@ophanim.ai">support@ophanim.ai</a>. Consent is not a condition of purchase.</p>
 
-  <h2>Contact</h2>
-  <p>Northlight Media<br>Email: <a href="mailto:support@ophanim.ai">support@ophanim.ai</a><br>Website: <a href="https://ophanimai.github.io/northlight-samples/">ophanimai.github.io/northlight-samples</a></p>
+    <h2>Cookies and analytics</h2>
+    <p>This website is a static informational site and does not use advertising cookies or third-party analytics to track you.</p>
 
-  <p>See also our <a href="terms.html">Terms &amp; Conditions</a>.</p>
+    <h2>Data retention</h2>
+    <p>We retain your mobile number and consent record for as long as you remain subscribed and for a reasonable period afterward to honor opt-out requests, after which we delete it.</p>
+
+    <h2>Security</h2>
+    <p>We use reasonable administrative and technical safeguards to protect the mobile number and consent information you provide.</p>
+
+    <h2>Children</h2>
+    <p>The program is not directed to children under 13, and we do not knowingly collect mobile numbers from children under 13.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>We may update this Privacy Policy from time to time. The effective date above reflects the latest revision.</p>
+
+    <h2>Contact us</h2>
+    <p>Northlight Media<br>Email: <a href="mailto:support@ophanim.ai">support@ophanim.ai</a><br>Website: <a href="https://ophanimai.github.io/northlight-samples/">ophanimai.github.io/northlight-samples</a></p>
+    <p>See also our <a href="terms.html">Terms &amp; Conditions</a>.</p>
+  </article>
 </main>
 
-<footer>
-  <div class="wrap">Northlight Media &middot; SMS/MMS Sample Photo Program</div>
+<footer class="site">
+  <div class="wrap">
+    <span>&copy; 2026 Northlight Media</span>
+    <span class="foot-links">
+      <a href="index.html">Overview</a>
+      <a href="optin.html">Opt-In</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+      <a href="mailto:support@ophanim.ai">support@ophanim.ai</a>
+    </span>
+  </div>
 </footer>
 </body>
 </html>
